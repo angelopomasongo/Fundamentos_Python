@@ -9,7 +9,7 @@ print("Hola, mundo")
 print("Estoy aprendiendo Python")
 print("Mi primer programa funciona correctamente")
 
-Nombre = 'Sasha'
+Nombre = 'Angelo'
 Curso = '3°C'
 Especialidad = 'Programacion'
 Aprendisaje = 'los comandos'
